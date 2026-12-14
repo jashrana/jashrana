@@ -7,14 +7,19 @@ I architect **production multi-agent systems, deterministic verification pipelin
 
 ---
 
-### 🔭 Featured Build: [`agentic-truth-reconciler`](https://github.com/jashrana/agentic-truth-reconciler)
+### 🌟 Featured Projects
 
-An auditable **multi-agent financial reconciliation and divergence-classification engine** benchmarked on [`PatronusAI/financebench`](https://huggingface.co/datasets/PatronusAI/financebench) across SEC 10-K filings—engineered to eliminate numerical hallucination and silent extraction errors in complex document QA.
-
+#### 1. [`agentic-truth-reconciler`](https://github.com/jashrana/agentic-truth-reconciler) — *Multi-Agent Financial Reconciliation & Divergence Engine* *(In Active Full-Run Benchmarking)*
+An auditable multi-agent reconciliation engine evaluated on [`PatronusAI/financebench`](https://huggingface.co/datasets/PatronusAI/financebench) across SEC 10-K filings, designed to eliminate numerical hallucination and silent extraction errors in high-stakes document QA.
 * **Parallel Subagent Orchestration:** Dispatches isolated worker subagents with strict scratch-file/merge state discipline to prevent race conditions and context pollution.
 * **Deterministic Verification Guardrails:** Programmatic unit normalization (`kg`/`kgph` → `MWh`/`kWh`, scale multipliers) and deterministic formula/AST evaluation rather than relying on LLM arithmetic.
-* **Divergence Classification Taxonomy:** Separates true factual conflicts from model-silence, retrieval misses, and schema mapping gaps.
-* **Human-in-the-Loop (HITL) & Observability:** FastAPI backend, embedded vector/hybrid retrieval index, SQLite HITL audit review queue, and real-time Streamlit + Plotly trace diagnostics.
+* **Divergence Classification & HITL:** Separates true factual conflicts from model-silence and schema mapping gaps, backed by a FastAPI service, embedded vector/hybrid retrieval index, SQLite HITL audit queue, and Streamlit + Plotly trace diagnostics.
+
+#### 2. [`Radiology-Image-Classification-COVID-19`](https://github.com/jashrana) — *Explainable Deep Learning for Chest X-Ray Triage (98% F1-Score)*
+*(Replace link above with exact repo URL)*  
+Multi-class clinical decision-support system for early detection of COVID-19 pneumonia, viral/bacterial pneumonia, and healthy lungs from Chest X-ray imaging—built with model interpretability at the core so clinicians can audit every prediction.
+* **Model Benchmarking & Optimization:** Evaluated and compared **CNN**, hybrid **CNN-SVM**, and **Vision Transformer (ViT)** architectures across PyTorch and TensorFlow/Keras, achieving a **98% F1-score** on pixel-based multi-class classification.
+* **Explainable AI (XAI) & Auditability:** Integrated **Grad-CAM** and **LIME** pixel-attribution overlays to highlight pathological lung regions and validate that model decisions align with clinical markers rather than dataset artifacts.
 
 ---
 
@@ -33,11 +38,12 @@ An auditable **multi-agent financial reconciliation and divergence-classificatio
 | :--- | :--- |
 | **Agentic & LLM Systems** | Multi-Agent Orchestration, Parallel Subagent Dispatch, Tool Calling / MCP, Hybrid RAG, Vector Search, Deterministic Guardrails, LLM Evals, HITL Queues |
 | **Backend & Infrastructure** | Python (`AsyncIO`, `Pydantic`), FastAPI, REST APIs, Docker, AWS (`EC2`, `S3`, `Redshift`, `Glue`, `SageMaker`), PostgreSQL, SQLite, n8n, Linux |
-| **ML, Retrieval & Observability** | PyTorch, Scikit-learn, Pandas, NumPy, SciPy, BM25 / Dense / Hybrid Retrieval, Streamlit, Plotly, Power BI, PLEXOS API |
+| **Deep Learning & Explainability** | PyTorch, TensorFlow/Keras, Vision Transformers (ViT), CNNs, OpenCV, Grad-CAM, LIME, Scikit-learn |
+| **Data, Retrieval & Observability** | Pandas, NumPy, SciPy, BM25 / Dense / Hybrid Retrieval, Streamlit, Plotly, Power BI, PLEXOS API |
 
 ---
 
-### 📫 Connect & Collaborate
+### 📫 Connect
 
 * **LinkedIn:** [linkedin.com/in/jashrana](https://www.linkedin.com/in/jashrana)
 * **Email:** [jashrana4@gmail.com](mailto:jashrana4@gmail.com)
