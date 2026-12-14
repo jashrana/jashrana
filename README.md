@@ -15,8 +15,7 @@ An auditable multi-agent reconciliation engine evaluated on [`PatronusAI/finance
 * **Deterministic Verification Guardrails:** Programmatic unit normalization (`kg`/`kgph` → `MWh`/`kWh`, scale multipliers) and deterministic formula/AST evaluation rather than relying on LLM arithmetic.
 * **Divergence Classification & HITL:** Separates true factual conflicts from model-silence and schema mapping gaps, backed by a FastAPI service, embedded vector/hybrid retrieval index, SQLite HITL audit queue, and Streamlit + Plotly trace diagnostics.
 
-#### 2. [`Radiology-Image-Classification-COVID-19`](https://github.com/jashrana) — *Explainable Deep Learning for Chest X-Ray Triage (98% F1-Score)*
-*(Replace link above with exact repo URL)*  
+#### 2. [`Radiology-Image-Classification-COVID-19`]([https://github.com/jashrana](https://github.com/jashrana/ChestXRayCovid19Detection_CNN_ViT_XAI)) — *Explainable Deep Learning for Chest X-Ray Triage (98% F1-Score)* 
 Multi-class clinical decision-support system for early detection of COVID-19 pneumonia, viral/bacterial pneumonia, and healthy lungs from Chest X-ray imaging—built with model interpretability at the core so clinicians can audit every prediction.
 * **Model Benchmarking & Optimization:** Evaluated and compared **CNN**, hybrid **CNN-SVM**, and **Vision Transformer (ViT)** architectures across PyTorch and TensorFlow/Keras, achieving a **98% F1-score** on pixel-based multi-class classification.
 * **Explainable AI (XAI) & Auditability:** Integrated **Grad-CAM** and **LIME** pixel-attribution overlays to highlight pathological lung regions and validate that model decisions align with clinical markers rather than dataset artifacts.
