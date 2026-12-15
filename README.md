@@ -3,19 +3,20 @@
 **Forward Deployed AI Engineer & Agentic Systems Builder**  
 MSc in Computer Science – Artificial Intelligence (1:1 Honours, University of Galway) • B.E. IT (Mumbai University)
 
-I architect **production multi-agent systems, deterministic verification pipelines, and forward-deployed AI platforms** that turn high-stakes enterprise data into auditable decisions.
+I build **auditable multi-agent systems and verification pipelines, and forward-deployed AI platforms** that turn high-stakes enterprise data into auditable decisions.
 
 ---
 
 ### 🌟 Featured Projects
 
-#### 1. [`agentic-truth-reconciler`](https://github.com/jashrana/agentic-truth-reconciler) — *Multi-Agent Financial Reconciliation & Divergence Engine* *(In Active Full-Run Benchmarking)*
-An auditable multi-agent reconciliation engine evaluated on [`PatronusAI/financebench`](https://huggingface.co/datasets/PatronusAI/financebench) across SEC 10-K filings, designed to eliminate numerical hallucination and silent extraction errors in high-stakes document QA.
-* **Parallel Subagent Orchestration:** Dispatches isolated worker subagents with strict scratch-file/merge state discipline to prevent race conditions and context pollution.
-* **Deterministic Verification Guardrails:** Programmatic unit normalization (`kg`/`kgph` → `MWh`/`kWh`, scale multipliers) and deterministic formula/AST evaluation rather than relying on LLM arithmetic.
-* **Divergence Classification & HITL:** Separates true factual conflicts from model-silence and schema mapping gaps, backed by a FastAPI service, embedded vector/hybrid retrieval index, SQLite HITL audit queue, and Streamlit + Plotly trace diagnostics.
+#### 1. [`agentic-truth-reconciler`](https://github.com/jashrana/agentic-truth-reconciler) — *Multi-agent check of SEC 10-K filings against a second record*
+The AI reads and quotes every number, plain code decides, and a person settles real conflicts. Benchmarked on 50 [FinanceBench](https://huggingface.co/datasets/PatronusAI/financebench) questions: **44/50 correct vs 36/50** for a single-prompt baseline, and **25/25 planted errors caught** (baseline 22/25).
+* **Parallel workers:** one isolated worker per source, with exact quotes and page numbers kept for every claim.
+* **Code, not the model, decides:** unit normalization, a tolerance check and a safe formula evaluator give each line one verdict.
+* **Human review and audit trail:** FastAPI, SQLite review queue and Streamlit app.
+* **Links:** **[Live demo](https://agentic-truth-reconciler.streamlit.app/)** · [Results](https://jashrana.github.io/agentic-truth-reconciler/) · [Architecture](https://github.com/jashrana/agentic-truth-reconciler/blob/main/docs/ARCHITECTURE.md)
 
-#### 2. [`Radiology-Image-Classification-COVID-19`](https://github.com/jashrana/ChestXRayCovid19Detection_CNN_ViT_XAI)) — *Explainable Deep Learning for Chest X-Ray Triage (98% F1-Score)* 
+#### 2. [`Radiology-Image-Classification-COVID-19`](https://github.com/jashrana/ChestXRayCovid19Detection_CNN_ViT_XAI) — *Explainable Deep Learning for Chest X-Ray Triage (98% F1-Score)* 
 Multi-class clinical decision-support system for early detection of COVID-19 pneumonia, viral/bacterial pneumonia, and healthy lungs from Chest X-ray imaging—built with model interpretability at the core so clinicians can audit every prediction.
 * **Model Benchmarking & Optimization:** Evaluated and compared **CNN**, hybrid **CNN-SVM**, and **Vision Transformer (ViT)** architectures across PyTorch and TensorFlow/Keras, achieving a **98% F1-score** on pixel-based multi-class classification.
 * **Explainable AI (XAI) & Auditability:** Integrated **Grad-CAM** and **LIME** pixel-attribution overlays to highlight pathological lung regions and validate that model decisions align with clinical markers rather than dataset artifacts.
